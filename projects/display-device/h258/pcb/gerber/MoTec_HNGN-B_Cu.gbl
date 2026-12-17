@@ -1,0 +1,119 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.6*%
+%TF.CreationDate,2025-11-07T21:20:30+09:00*%
+%TF.ProjectId,MoTec_HNGN,4d6f5465-635f-4484-9e47-4e2e6b696361,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.6) date 2025-11-07 21:20:30*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%TA.AperFunction,ComponentPad*%
+%ADD10RoundRect,0.250000X0.550000X-0.550000X0.550000X0.550000X-0.550000X0.550000X-0.550000X-0.550000X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11C,1.600000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD12C,4.400000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD13RoundRect,0.250000X0.625000X-0.350000X0.625000X0.350000X-0.625000X0.350000X-0.625000X-0.350000X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD14O,1.750000X1.200000*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD15RoundRect,0.250000X-0.625000X0.350000X-0.625000X-0.350000X0.625000X-0.350000X0.625000X0.350000X0*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,CP1,1*%
+%TO.N,/+5V*%
+X122000000Y-59700000D03*
+D11*
+%TO.P,CP1,2*%
+%TO.N,/GND*%
+X122000000Y-57200000D03*
+%TD*%
+D12*
+%TO.P,M2,1*%
+%TO.N,N/C*%
+X245680418Y-77301116D03*
+%TD*%
+D13*
+%TO.P,J1,1,Pin_1*%
+%TO.N,/DATA*%
+X128400000Y-61200000D03*
+D14*
+%TO.P,J1,2,Pin_2*%
+%TO.N,/+5V*%
+X128400000Y-59200000D03*
+%TO.P,J1,3,Pin_3*%
+%TO.N,/GND*%
+X128400000Y-57200000D03*
+%TD*%
+D15*
+%TO.P,J3,1,Pin_1*%
+%TO.N,/+5V*%
+X138140510Y-68200000D03*
+D14*
+%TO.P,J3,2,Pin_2*%
+%TO.N,/GND*%
+X138140510Y-70200000D03*
+%TO.P,J3,3,Pin_3*%
+%TO.N,/D+*%
+X138140510Y-72200000D03*
+%TO.P,J3,4,Pin_4*%
+%TO.N,/D-*%
+X138140510Y-74200000D03*
+%TD*%
+D13*
+%TO.P,J2,1,Pin_1*%
+%TO.N,/DATA*%
+X48500000Y-72500000D03*
+D14*
+%TO.P,J2,2,Pin_2*%
+%TO.N,/+5V*%
+X48500000Y-70500000D03*
+%TO.P,J2,3,Pin_3*%
+%TO.N,/GND*%
+X48500000Y-68500000D03*
+%TD*%
+D15*
+%TO.P,J4,1,Pin_1*%
+%TO.N,/+5V*%
+X115640510Y-68200000D03*
+D14*
+%TO.P,J4,2,Pin_2*%
+%TO.N,/GND*%
+X115640510Y-70200000D03*
+%TO.P,J4,3,Pin_3*%
+%TO.N,/D+*%
+X115640510Y-72200000D03*
+%TO.P,J4,4,Pin_4*%
+%TO.N,/D-*%
+X115640510Y-74200000D03*
+%TD*%
+M02*
